@@ -31,6 +31,92 @@ main>section:not([hidden]){animation:vin .45s var(--eo) both}
 .fr i{font-style:normal;padding:0 3px}.fr i+i{border-top:2px solid currentColor}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.cic{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vh{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.chh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:4px}
+.chh h2{font:700 21px 'Readex Pro',sans-serif;margin:0}
+#all.pill{background:var(--soft);color:var(--blue2);border-radius:999px;min-height:38px;padding:0 14px;font-weight:700;font-size:15px;box-shadow:none;border:0;margin:0}
+.chs .chn{margin:0 0 12px}
+.dock.fl{position:fixed;inset-inline:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:15;max-width:560px;margin:0 auto;box-shadow:0 10px 30px #0b1a1e33;animation:su .3s var(--eo)}
+.dock[hidden]{display:none}
+@keyframes su{from{transform:translateY(120%)}}
+.chsum{color:var(--blue2);font-weight:800;font-size:14.5px;margin:0 0 10px}
+.dock{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px 14px;border-radius:18px;background:var(--bg);border:2px solid var(--line)}
+.dock>div{flex:1;min-width:0}.dock b{display:block;font:700 17px 'Readex Pro',sans-serif}.dock span{color:var(--mut);font-size:14px;font-weight:700}
+.dock .go2{background:var(--accb);color:#fff;border-radius:14px;min-height:48px;padding:0 18px;font-weight:800;font-size:16px;box-shadow:0 4px 0 var(--accd);flex:none}
+.chs .ch,.chs .ch:has(input:checked){all:unset}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cd{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"ic cn sw" "tx tx tx";align-items:center;gap:6px 8px;padding:9px 10px;border-radius:18px;background:var(--bg);border:2px solid var(--line);border-bottom-width:4px;cursor:pointer;position:relative;transition:background .2s,border-color .2s}
+.cd .ic{grid-area:ic;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--t);color:var(--c);transition:.2s}
+.cd .tx{grid-area:tx;min-width:0}.cd .sw{grid-area:sw;width:40px;height:24px}.cd .sw::after{width:18px;height:18px}.cd:has(input:checked) .sw::after{right:19px}.cd .cn{grid-area:cn;white-space:nowrap;color:var(--c);font:700 13px 'Readex Pro',sans-serif}.cd small{display:block;color:var(--c);font:700 13px 'Readex Pro',sans-serif}
+.cd b{display:block;font-size:15px;line-height:1.35}.cd em{font-style:normal;color:var(--mut);font-size:13.5px;font-weight:700}
+.sw{width:46px;height:28px;border-radius:99px;background:light-dark(#d5e3e7,#2b4a52);position:relative;flex:none;transition:background .2s}
+.sw::after{content:"";position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0003;transition:right .25s var(--spring)}
+.cd:has(input:checked){border-color:var(--c);background:var(--t)}
+.cd:has(input:checked) .ic{background:var(--c);color:#fff}
+.cd:has(input:checked) .sw{background:var(--c)}.cd:has(input:checked) .sw::after{right:21px}
+.cd:has(input:focus-visible){outline:3px solid var(--sun);outline-offset:2px}
+
+.pick{display:flex;align-items:center;gap:10px;width:100%;margin:4px 0 14px;padding:10px 12px;border-radius:16px;background:var(--soft);border:2px solid var(--line);box-shadow:none;min-height:60px;text-align:start;color:var(--ink)}
+.pick .pt{flex:1;min-width:0;white-space:nowrap}.pick small{display:block;color:var(--mut);font-weight:700;font-size:13px}.pick b{font-size:16px}
+.pick .dots{display:flex;gap:3px;flex:none}.pick .dots i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:700 12px 'Readex Pro',sans-serif;font-style:normal;background:var(--bg);color:var(--mut);border:2px solid var(--line)}
+.pick .dots i.on{background:var(--c);border-color:var(--c);color:#fff}
+.pick .chev{width:22px;height:22px;fill:none;stroke:var(--blue2);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sheet{position:fixed;inset:0;z-index:30}
+.shb{position:absolute;inset:0;background:#0b1a1e99;animation:fi .25s}
+.sheet .shp{position:absolute;inset-inline:0;bottom:0;max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain;background:var(--bg);border-radius:26px 26px 0 0;padding:10px var(--gut) max(16px,env(safe-area-inset-bottom));max-width:640px;margin:0 auto;animation:su .35s var(--eo)}
+.sheet .dock{position:sticky;bottom:0;margin-top:12px;box-shadow:0 -10px 20px var(--bg)}
+.sheet .cards{padding-bottom:4px}
+.grab{display:block;width:44px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 12px}
+@keyframes su{from{transform:translateY(100%)}}@keyframes fi{from{opacity:0}}
+.hrow:has(#chgo){display:none}
+
+/* ---- app-like start screen ---- */
+#start .facts{display:none}
+#start .hero3{padding-block:10px 64px}
+#start .hg{flex-direction:column;text-align:center;gap:6px;margin-top:4px}
+#start .cmp{width:84px;order:-1}
+#start .hc h2{font-size:clamp(21px,5.4vw,32px);margin:0 0 6px}
+#start .hs{margin:0 auto;max-width:34ch;font-size:15.5px;opacity:.9}
+#start .sg{grid-template-columns:minmax(0,1fr);max-width:560px;margin-inline:auto}
+#start .sb{display:contents}
+#start .hcard{padding:16px}
+#start .pick{margin-top:0}
+#start label[for=nm]{margin-top:2px}
+#go1{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;font-size:20px;margin-top:16px}
+#go1 small{font-size:14px;font-weight:700;background:rgb(255 255 255/.18);border-radius:99px;padding:3px 10px}
+.demob{display:flex;align-items:center;justify-content:center;gap:7px;margin:10px auto 0;text-decoration:none}
+.demob svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.sh2 .shp{max-width:560px;margin:0 auto;padding:10px var(--gut) max(18px,env(safe-area-inset-bottom))}
+.sh2 h2{font:700 22px 'Readex Pro',sans-serif;margin:0 0 10px}
+.rlist{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-direction:column;gap:8px}
+.rlist li{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:12px 14px;font-size:16px}
+.rlist svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--blue2);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.rlist li:first-child svg{stroke:var(--r)}
+.sh2 .lk{margin-top:6px}
+.sh2 #begin{margin-top:14px;min-height:58px}
+.dmc{display:flex;align-items:center;gap:16px;background:var(--soft);border-radius:20px;padding:14px;margin:8px 0 10px}
+.ring{position:relative;width:96px;flex:none}.ring svg{display:block;width:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:12}.ring .rt{stroke:var(--line)}.ring .rv{stroke:var(--g);stroke-linecap:round;stroke-dasharray:0 100;transition:stroke-dasharray 1.2s var(--eo)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 22px 'Readex Pro',sans-serif;color:var(--gt)}
+.dmc strong{display:block;font:700 19px 'Readex Pro',sans-serif}.dmc span{display:block;color:var(--mut);font-weight:700;font-size:14.5px}
+.dmc em{display:inline-block;font-style:normal;margin-top:6px;background:var(--bg);border-radius:10px;padding:4px 10px;font-weight:700;font-size:13.5px;color:var(--rt)}
+.drows .row{display:flex;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid var(--line);font-weight:500}.drows .row:last-child{border:0}.drows .tag{margin-inline-start:auto;font-weight:700;font-size:14px;border-radius:8px;padding:3px 9px;background:var(--soft)}.drows .row:has(.dg) .tag{color:var(--gt)}.drows .row:has(.dy) .tag{color:var(--yt)}.drows .row:has(.dr) .tag{color:var(--rt)}
+.drows .row{opacity:0;transform:translateY(8px);transition:.4s var(--eo)}
+.drows.in .row{opacity:1;transform:none}
+.drows.in .row:nth-child(2){transition-delay:.12s}.drows.in .row:nth-child(3){transition-delay:.24s}.drows.in .row:nth-child(4){transition-delay:.36s}
+.ghost2{background:var(--soft)!important;color:var(--ink)!important;box-shadow:0 4px 0 var(--line)!important;margin-top:14px}
+@media (prefers-reduced-motion:reduce){.drows .row{transition:none}.ring .rv{transition:none}}
+
+/* scratchpad: label + one-time hint */
+#padb.pulse{animation:pbp 1.1s var(--eo) 2}
+@keyframes pbp{0%{box-shadow:0 0 0 0 rgb(11 114 128/.55)}100%{box-shadow:0 0 0 14px rgb(11 114 128/0)}}
+.phint{position:fixed;z-index:60;white-space:nowrap;background:var(--blue);color:#fff;border-radius:14px;padding:5px 11px;font:700 14px/1.5 'Tajawal',sans-serif;box-shadow:0 12px 28px -12px rgb(4 12 60/.6);opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s var(--eo);cursor:pointer}
+.phint.in{opacity:1;transform:none}
+.phint::before{content:"";position:absolute;bottom:-5px;inset-inline-end:var(--ax,18px);width:10px;height:10px;background:inherit;transform:rotate(45deg);border-radius:3px}
+@media (prefers-reduced-motion:reduce){#padb.pulse{animation:none}.phint{transition:none}}
 </style>
 </head>
 <body>
@@ -128,28 +214,19 @@ input{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line)
     <div class="sa">
       <div class="hcard">
       <ul class="facts" id="facts"></ul>
+      <button type="button" class="pick" id="pick" aria-haspopup="dialog"><span class="pt"><small>الفصول المطلوبة</small><b></b></span><span class="dots"></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <label for="nm">اسم الطالب <span class="req">(مطلوب)</span></label>
       <input id="nm" autocomplete="off" placeholder="مثال: ناصر" required aria-required="true" aria-describedby="nmerr" maxlength="40">
       <p id="nmerr" class="nmerr" role="alert"></p>
-      <button class="go" id="begin">ابدأ الاختبار</button>
-      <div class="hrow"><button type="button" class="link" id="chgo">اختيار الفصول</button></div>
-      <div class="lk" id="lk"></div>
+      <button type="button" class="go" id="go1"><span id="go1t">ابدأ الاختبار</span></button>
+      <button type="button" class="link demob" id="demob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg>شاهد مثالًا للتقرير</button>
+      <div class="hrow" hidden><button type="button" class="link" id="chgo">اختيار الفصول</button></div>
     </div>
-      <div class="sinfo">
-      <p class="note">إذا لم تعرف الإجابة اضغط «لا أعرف». وإذا اخترت إجابة وأنت غير متأكد منها فاختر «أخمّن»، فهذا يجعل التقرير أدق.</p>
-      <p class="rule"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M12 8v5M12 16.5v.5"/></svg><span>أثناء الاختبار: الخروج من الصفحة أو فتح تطبيق آخر يُحسب خروجًا. أول خروجين يظهر بعدهما تنبيه، والخروج الثالث يعيد الاختبار من البداية بترتيب مختلف. أرقام الأسئلة تتغير في كل اختبار، وفيه أسئلة تأكيد، وبعد كل إجابة يحدد الطالب هل هو متأكد أم يخمّن. يظهر هذا كله لولي الأمر في التقرير.</span></p>
-    </div>
+
     </div>
     <div class="sb">
-      <fieldset class="chs" id="chsf"><legend>الفصول المطلوبة</legend><p class="note chn">اختر الفصول التي درسها الطالب: فصلًا واحدًا أو أكثر.</p><p id="cherr" class="nmerr" role="alert"></p><div id="chs"></div><button type="button" class="ghost sm" id="all">اختيار كل الفصول</button></fieldset>
-      <div class="demo" aria-label="شكل التقرير">
-      <h3>هكذا يبدو التقرير</h3>
-      <div class="row"><span class="dot dg"></span>ترتيب العمليات<span class="tag">متقن</span></div>
-      <div class="row"><span class="dot dy"></span>مقارنة الكسور العشرية<span class="tag">يحتاج مراجعة</span></div>
-      <div class="row"><span class="dot dr"></span>القسمة على عدد من رقمين<span class="tag">يحتاج تأسيسًا</span></div>
-      <div class="row"><span class="dot dg"></span>تقريب الكسور<span class="tag">متقن</span></div>
-      <p class="note">مثال توضيحي</p>
-    </div>
+      <div class="sheet" id="sheet" hidden><div class="shb" id="shb"></div><fieldset class="chs shp" id="chsf" aria-labelledby="chlg" role="dialog" aria-modal="true"><span class="grab" aria-hidden="true"></span><div class="chh"><h2 id="chlg">ماذا درس الطالب؟</h2><button type="button" class="pill" id="all">اختيار الكل</button></div><p class="note chn">شغّل الفصول التي درسها الطالب.</p><p id="cherr" class="nmerr" role="alert"></p><div id="chs" class="cards"></div><div class="dock"><div><b id="dkn"></b><span id="dks"></span></div><button type="button" class="go2" id="shok">تم</button></div></fieldset></div>
+
     </div>
   </div>
 </section>
@@ -251,6 +328,28 @@ input{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line)
 .ds b{width:18px;height:18px;border-radius:50%;background:var(--acc)}
 .dc>span{border-top:2px solid var(--ink);text-align:center;font-weight:700;padding-top:4px}
 </style>
+
+<div class="sheet sh2" id="ready" hidden><div class="shb" data-close></div><div class="shp" role="dialog" aria-modal="true" aria-labelledby="rdh"><span class="grab" aria-hidden="true"></span>
+  <h2 id="rdh">جاهز؟</h2>
+  <ul class="rlist">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M12 8v5M12 16.5v.5"/></svg><span><b>لا تخرج من الصفحة</b> حتى ينتهي الاختبار.</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17v.5"/></svg><span>إن لم تعرف الإجابة فاضغط <b>«لا أعرف»</b>.</span></li>
+  </ul>
+  <div class="lk" id="lk"></div>
+  <button class="go" id="begin">ابدأ الآن</button>
+</div></div>
+<div class="sheet sh2" id="demo" hidden><div class="shb" data-close></div><div class="shp" role="dialog" aria-modal="true" aria-labelledby="dmh"><span class="grab" aria-hidden="true"></span>
+  <h2 id="dmh">هكذا يصلك التقرير</h2><p class="note">مثال توضيحي لطالب أنهى فصلين.</p>
+  <div class="dmc"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="rt"/><circle cx="60" cy="60" r="50" class="rv" pathLength="100"/></svg><b id="dmp">٠٪</b></div>
+   <div><strong>ناصر</strong><span>أتقن ٥ مهارات من ٨</span><em>ابدأ بـ: القسمة على عدد من رقمين</em></div></div>
+  <div class="drows">
+   <div class="row"><span class="dot dg"></span>ترتيب العمليات<span class="tag">متقن</span></div>
+   <div class="row"><span class="dot dy"></span>مقارنة الكسور العشرية<span class="tag">يحتاج مراجعة</span></div>
+   <div class="row"><span class="dot dr"></span>القسمة على عدد من رقمين<span class="tag">يحتاج تأسيسًا</span></div>
+   <div class="row"><span class="dot dg"></span>تقريب الكسور<span class="tag">متقن</span></div>
+  </div>
+  <button type="button" class="go ghost2" data-close>حسنًا</button>
+</div></div>
 <section id="quiz" class="wrap" hidden>
   <p id="warn" class="warnb" role="alert" hidden><b></b></p>
   <div class="bar"><i id="pb"></i></div>
@@ -920,6 +1019,26 @@ function mk(i,avoid){
 const TW=U.map((_,u)=>Math.ceil(S.filter(s=>s.u===u).length/3));
 
 const pl=(n,a,b)=>num(n)+' '+(n>=3&&n<=10?a:b);
+const CI=(U[0]==='القيمة المنزلية')?[['pv','#0b7280','light-dark(#dff3f5,#12333a)'],['pm','#3a63c9','light-dark(#e6edfb,#1a2442)'],['mul','#c2410c','light-dark(#fdece4,#3a2016)'],['div','#7a4fc2','light-dark(#efe8fa,#2a1f3d)'],['alg','#137a52','light-dark(#e1f4ea,#123326)'],['fr','#b4549a','light-dark(#f9e6f2,#3a1a30)']]:[['pat','#0b7280','light-dark(#dff3f5,#12333a)'],['bar','#3a63c9','light-dark(#e6edfb,#1a2442)'],['dec','#c2410c','light-dark(#fdece4,#3a2016)'],['fr','#7a4fc2','light-dark(#efe8fa,#2a1f3d)'],['rul','#137a52','light-dark(#e1f4ea,#123326)']];
+const IC={
+pv:'<rect x="3" y="6" width="5" height="12" rx="1.5"/><rect x="9.5" y="6" width="5" height="12" rx="1.5"/><rect x="16" y="6" width="5" height="12" rx="1.5"/><path d="M5.5 10v4M12 10.5h1.2v3.5M18 10.5h1.5l-1.5 3.5"/>',
+pm:'<path d="M7 4v8M3 8h8"/><path d="M13 18h8"/><path d="M14 4l6 6M20 4l-6 6" opacity="0"/>',
+mul:'<path d="M6 6l12 12M18 6L6 18"/>',
+div:'<path d="M5 12h14"/><circle cx="12" cy="6.5" r="1.4" fill="currentColor"/><circle cx="12" cy="17.5" r="1.4" fill="currentColor"/>',
+alg:'<path d="M4 7l6 8M10 7l-6 8"/><path d="M14 10h6M14 14h6"/>',
+pat:'<path d="M6.5 15.5l4-2.5M13.5 10.5l4-3"/><circle cx="5" cy="17" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/>',
+bar:'<path d="M4 20h16"/><rect x="5" y="11" width="3" height="7" rx="1"/><rect x="10.5" y="6" width="3" height="12" rx="1"/><rect x="16" y="13" width="3" height="5" rx="1"/>',
+dec:'<rect x="3" y="7" width="7" height="10" rx="3"/><circle cx="12.5" cy="16" r=".8" fill="currentColor"/><rect x="15" y="7" width="6" height="10" rx="3"/>',
+fr:'<path d="M12 3v6M9 6h6"/><path d="M4 12h16"/><path d="M12 15v6M9 18h6"/>',
+rul:'<rect x="2.5" y="8" width="19" height="8" rx="1.5" transform="rotate(-35 12 12)"/><path d="M8 9.5l1.2 1.7M11 7.4l1.2 1.7M14 5.3l1.2 1.7M6.5 13l1.6 2.3"/>'};
+const ico=u=>'<svg class="cic" viewBox="0 0 24 24" aria-hidden="true">'+IC[CI[u%CI.length][0]]+'</svg>';
+const nch=n=>n===1?'فصل واحد':n===2?'فصلان':pl(n,'فصول','فصلًا');
+const sumtxt=()=>{const n=st.sel.reduce((a,u)=>a+cnt[u],0),m=Math.max(5,Math.round(n/5)*5);return n?pl(n,'أسئلة','سؤالًا')+' · نحو '+pl(m,'دقائق','دقيقة'):'لم تختر أي فصل بعد'};
+let dockIO=null,beginVis=true;
+const dockShow=()=>{const d=$('dock');if(d&&d.classList.contains('fl'))d.hidden=!(st.sel.length&&!beginVis&&st.v==='start')};
+setTimeout(()=>{const dk=$('dock');if(dk&&dk.classList.contains('fl'))document.body.appendChild(dk);document.addEventListener('click',()=>setTimeout(dockShow,60));const bg=$('begin');if(bg&&'IntersectionObserver' in window){dockIO=new IntersectionObserver(es=>{beginVis=es[0].isIntersecting;dockShow()});dockIO.observe(bg)}},0);
+const dock=()=>{dockShow();if($('chsum'))$('chsum').textContent=st.sel.length?nch(st.sel.length)+' · '+sumtxt():'لم تختر أي فصل بعد';if(!$('dkn'))return;$('dkn').textContent=st.sel.length?nch(st.sel.length):'اختر الفصول';$('dks').textContent=sumtxt()};
+
 const QU=Q.map(q=>S[SI[q.k]].u);
 const cnt=U.map((_,u)=>QU.filter(x=>x===u).length+TW[u]);
 
@@ -947,10 +1066,20 @@ let kick=()=>{};
 function show(v){document.documentElement.dataset.v=v;if(!$('pad').hidden||!$('shot').hidden){$('pad').hidden=$('shot').hidden=true;document.body.style.overflow=''}st.v=v;['start','quiz','lock','report','practice'].forEach(x=>$(x).hidden=x!==v);scrollTo(0,0);kick()}
 
 function chapters(){
-  $('chs').innerHTML=U.map((n,u)=>'<label class="ch"><input type="checkbox" value="'+u+'"'+(st.sel.includes(u)?' checked':'')+'><span><b>الفصل '+num(u+1)+':</b> '+n+' <small>'+pl(cnt[u],'أسئلة','سؤالًا')+'</small></span></label>').join('');
+  $('chs').innerHTML=U.map((n,u)=>{const c=CI[u%CI.length];return '<label class="cd" style="--c:'+c[1]+';--t:'+c[2]+'"><input class="vh" type="checkbox" value="'+u+'"'+(st.sel.includes(u)?' checked':'')+'><span class="ic">'+ico(u)+'</span><small class="cn">الفصل '+num(u+1)+'</small><span class="tx"><b>'+n+'</b><em>'+pl(cnt[u],'أسئلة','سؤالًا')+'</em></span><span class="sw" aria-hidden="true"></span></label>'}).join('');
   facts();
 }
-function facts(){
+
+function pickrow(){const p=$('pick');if(!p)return;const n=st.sel.length;
+  p.querySelector('b').textContent=n===U.length?'كل الفصول':n?nch(n)+' من '+num(U.length):'اختر الفصول';
+  p.querySelector('.dots').innerHTML=U.map((_,u)=>'<i class="'+(st.sel.includes(u)?'on':'')+'" style="--c:'+CI[u%CI.length][1]+'">'+num(u+1)+'</i>').join('')}
+setTimeout(()=>document.body.appendChild($('sheet')),0);
+const openSheet=()=>{$('sheet').hidden=false;document.body.style.overflow='hidden'};
+const closeSheet=()=>{$('sheet').hidden=true;document.body.style.overflow='';$('pick').focus()};
+document.addEventListener('click',e=>{if(e.target.closest('#pick'))openSheet();if(e.target.closest('#shb,#shok'))closeSheet()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('sheet').hidden)closeSheet()});
+$('begin')?.addEventListener('click',e=>{if(!st.sel.length){e.stopImmediatePropagation();openSheet();$('cherr').textContent='اختر الفصول التي درسها الطالب أولًا.'}},true);
+function facts(){dock();pickrow();
   const n=st.sel.reduce((a,u)=>a+cnt[u],0),k=S.filter(s=>st.sel.includes(s.u)).length,m=Math.max(5,Math.round(n/5)*5);
   $('facts').innerHTML=n?'<li>'+pl(n,'أسئلة','سؤالًا')+'</li><li>نحو '+pl(m,'دقائق','دقيقة')+'</li><li>'+pl(k,'مهارات','مهارة')+'</li>':'<li>اختر الفصول التي درسها الطالب</li>';
 }
@@ -1032,7 +1161,7 @@ function draw(){
     'خرجت من صفحة الاختبار ثلاث مرات، فبدأ الاختبار من جديد بترتيب مختلف.';
   $('qt').innerHTML=fmt(q.q);
   $('fig').innerHTML=q.f?fig(q.f):'';
-  $('padw').innerHTML=padBtn('q'+n,'padb','id="padb"');
+  $('padw').innerHTML=padBtn('q'+n,'padb','id="padb"');hintArm();
   $('opts').innerHTML=st.ord[n].map((j,k)=>'<button class="opt'+(popJ===j&&a===j?' pop':'')+'" style="--i:'+k+'" data-j="'+j+'" aria-pressed="'+(a===j)+'">'+opt(q.o[j])+'</button>').join('');popJ=null;
   ['qt','fig','opts'].forEach(id=>{const e=$(id);if(fresh){e.classList.remove('qa');void e.offsetWidth;e.classList.add('qa')}else if(id==='opts')e.classList.remove('qa')});
   $('idk').setAttribute('aria-pressed',a===-1);
@@ -1401,6 +1530,47 @@ function start(d){
     if(st.v==='quiz'){show('quiz');draw()}else if(st.v==='lock')show('lock');else if(st.v==='report')report();else if(st.v==='practice'&&st.pr&&P[st.pr.k]){const pr=st.pr;report();st.pr=pr;practice(pr.k,true);show('practice')}}
 }
 if(!st.v)st.v='start';document.documentElement.dataset.v=st.v;
+
+// ---- app-like start: main button, ready sheet, report preview, remember last choice ----
+(()=>{
+  const LR='bousla-g5-last';
+  const sh=id=>{const e=$(id);document.body.appendChild(e);return e};
+  const ready=sh('ready'),demo=sh('demo');
+  const open=e=>{e.hidden=false;document.body.style.overflow='hidden'};
+  const close=e=>{e.hidden=true;if($('sheet').hidden&&ready.hidden&&demo.hidden)document.body.style.overflow=''};
+  [ready,demo].forEach(e=>e.addEventListener('click',ev=>{if(ev.target.closest('[data-close]'))close(e)}));
+  document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){close(ready);close(demo)}});
+  const label=()=>{const n=st.sel.reduce((a,u)=>a+cnt[u],0);$('go1t').innerHTML=n?'ابدأ الاختبار <small>'+pl(n,'أسئلة','سؤالًا')+'</small>':'ابدأ الاختبار'};
+  const remember=()=>{try{localStorage.setItem(LR,JSON.stringify({nm:$('nm').value,sel:st.sel}))}catch(e){}};
+  const f0=facts;facts=function(){f0();label();remember()};
+  $('nm').addEventListener('input',()=>{remember();$('nmerr').textContent='';$('nm').removeAttribute('aria-invalid')});
+  try{const d=JSON.parse(localStorage.getItem(LR));if(d){if(d.nm)$('nm').value=d.nm;if(Array.isArray(d.sel)){st.sel=d.sel.filter(u=>u>=0&&u<U.length);chapters()}}}catch(e){}
+  label();
+  $('go1').addEventListener('click',()=>{
+    if(!st.sel.length){openSheet();$('cherr').textContent='اختر الفصول التي درسها الطالب أولًا.';return}
+    const v=$('nm').value.replace(/\s+/g,' ').trim();
+    if(v.replace(/[^\p{L}]/gu,'').length<2){const f=$('nm');f.setAttribute('aria-invalid','true');$('nmerr').textContent=v?'اكتب اسم الطالب كاملًا (حرفان على الأقل).':'اكتب اسم الطالب أولًا، فالتقرير يصدر باسمه.';f.focus();return}
+    open(ready);setTimeout(()=>$('begin').focus({preventScroll:true}),350)});
+  $('begin').addEventListener('click',()=>setTimeout(()=>{if(st.v!=='start'){close(ready);document.body.style.overflow=''}},30));
+  $('demob').addEventListener('click',()=>{open(demo);const r=demo.querySelector('.drows'),c=demo.querySelector('.rv');r.classList.remove('in');c.style.strokeDasharray='0 100';$('dmp').textContent=num(0)+'٪';
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{r.classList.add('in');c.style.strokeDasharray='63 100';let t0=null;const step=t=>{t0??=t;const p=Math.min(1,(t-t0)/1200);$('dmp').textContent=num(Math.round(63*(1-Math.pow(1-p,3))))+'٪';if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}))});
+})();
+
+// ---- one-time scratchpad hint: first question the student thinks on for 10 s ----
+let hintDone=false,hintT=0;
+function hintHide(){clearTimeout(hintT);const h=document.querySelector('.phint');if(h){h.classList.remove('in');setTimeout(()=>h.remove(),250)}}
+function hintArm(){clearTimeout(hintT);if(hintDone)return;hintT=setTimeout(hintShow,10000)}
+function hintShow(){
+  const b=$('padb');if(hintDone||st.v!=='quiz'||!b||!$('pad').hidden)return;
+  hintDone=true;const r=b.getBoundingClientRect(),h=document.createElement('div');
+  h.className='phint';h.setAttribute('role','status');h.textContent='تحتاج مسودة؟';document.body.appendChild(h);
+  const w=h.offsetWidth,left=Math.max(10,Math.min(innerWidth-w-10,r.left+r.width/2-w/2));
+  h.style.left=left+'px';h.style.top=Math.max(4,r.top-h.offsetHeight-8)+'px';h.style.setProperty('--ax',Math.max(10,(r.left+r.width/2)-left-5)+'px');
+  requestAnimationFrame(()=>h.classList.add('in'));b.classList.add('pulse');
+  h.addEventListener('click',hintHide);hintT=setTimeout(hintHide,5000)}
+$('begin').addEventListener('click',()=>{hintDone=false},true);
+document.addEventListener('click',e=>{if(e.target.closest('#padb')){hintDone=true;hintHide()}else if(e.target.closest('#opts,#conf,#next,#prev,#idk')&&!document.querySelector('.phint'))clearTimeout(hintT)},true);
+addEventListener('scroll',hintHide,{passive:true});
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
 </script>
