@@ -62,6 +62,10 @@ html[data-v=start] .top,html[data-v=report] .top{display:none}
 .hero3::before{content:"";position:absolute;inset:0;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M20 12v16M12 20h16M78 70l12 12M90 70 78 82M70 22h20'/%3E%3Ccircle cx='80' cy='14' r='2' fill='%23fff'/%3E%3Ccircle cx='80' cy='30' r='2' fill='%23fff'/%3E%3Cpath d='M16 86h14M16 94h14'/%3E%3C/svg%3E")}
 .hg{position:relative;display:flex;align-items:center;gap:clamp(12px,3vw,40px);max-width:1100px}
 .hc{flex:1}
+.htop{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px 12px;max-width:1100px;margin-bottom:10px}.htop .brand{margin:0}
+.allg{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:4px 14px;border-radius:999px;background:rgb(255 255 255/.14);box-shadow:inset 0 0 0 1px rgb(255 255 255/.35);color:#fff;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}
+@media(hover:hover){.allg:hover{background:rgb(255 255 255/.24)}}
+.allg:focus-visible{outline:3px solid #ffbe2e;outline-offset:2px}
 .brand{margin:0 0 8px;font-size:15px;opacity:.9}.brand b{font-family:"Readex Pro",sans-serif;font-size:19px;opacity:1}
 .hc h2{font-size:clamp(21px,3.6vw,36px);line-height:1.45;margin:0 0 10px}
 .hs{margin:0;font-size:clamp(15px,1.9vw,18px);opacity:.92;max-width:36em}
@@ -111,9 +115,9 @@ input{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line)
 <main>
 <section id="start">
   <div class="hero3">
+    <div class="wrap htop"><p class="brand"><b>بوصلة</b> · رياضيات الصف الخامس، الفصل الأول</p><a class="allg" href="../index.html"><span aria-hidden="true">→</span> كل الصفوف</a></div>
     <div class="wrap hg">
       <div class="hc">
-        <p class="brand"><b>بوصلة</b> · رياضيات الصف الخامس، الفصل الأول</p>
         <h2>قبل الإختبار النهائي ، تحقق أين يقف ابنك بالضبط</h2>
         <p class="hs">تقرير لولي الأمر يبيّن ما أتقنه ابنك وما يحتاج تدريبًا، ومعه سبب كل خطأ.</p>
       </div>
