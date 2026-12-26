@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بوصلة: تشخيص رياضيات السادس</title>
-<meta name="claude:search" content="اختبار تشخيصي تفاعلي في رياضيات الصف السادس، الفصل الأول، بواجهة فيروزية هادئة وشعار بوصلة يتحرك نحو اللمسة: ٢٠ مهارة بأسئلة أرقامها تتغير في كل مرة، والفصول غير مختارة مسبقًا، واختيارها واسم الطالب إلزاميان ومسودة لكل سؤال. يصعّب الغش: تنبيه ثم إعادة عند الخروج من الصفحة، وأسئلة تأكيد، وسؤال الثقة بعد كل إجابة، ورمز لولي الأمر. يعرض التقرير أشرطة الفصول والمهارات وأسباب الأخطاء ومسودات الحل وسير الاختبار، وصورة ملوّنة للتقرير تُرسل على الواتساب بعبارات ورسوم تناسب كل مستوى، مع تدريب لكل مهارة بتمارين متجددة وحفظ النتائج.">
+<meta name="claude:search" content="اختبار تشخيصي تفاعلي في رياضيات الصف السادس، الفصل الأول، بواجهة فيروزية هادئة وشعار بوصلة يتحرك نحو اللمسة: ٢٠ مهارة بأسئلة أرقامها تتغير في كل مرة، والفصول غير مختارة مسبقًا، واختيارها واسم الطالب إلزاميان ومسودة لكل سؤال. يصعّب الغش: حفظ التقدم على الجهاز وإكمال الاختبار بعد العودة، وأسئلة تأكيد، وسؤال الثقة بعد كل إجابة، ورمز لولي الأمر. يعرض التقرير أشرطة الفصول والمهارات وأسباب الأخطاء ومسودات الحل وسير الاختبار، وصورة ملوّنة للتقرير تُرسل على الواتساب بعبارات ورسوم تناسب كل مستوى، مع تدريب لكل مهارة بتمارين متجددة وحفظ النتائج.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M85.74 40.42A37 37 0 0 1 40.42 85.74' fill='none' stroke='%2306363d' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M14.26 59.58A37 37 0 0 1 59.58 14.26' fill='none' stroke='%2306363d' stroke-width='11' stroke-linecap='round'/%3E%3Cg transform='rotate(45 50 50)'%3E%3Cpath d='M50 4L50 50L40 50Z' fill='%23096d7a'/%3E%3Cpath d='M50 4L60 50L50 50Z' fill='%230e8a9a'/%3E%3Cpath d='M50 96L40 50L50 50Z' fill='%237ccbd5'/%3E%3Cpath d='M50 96L50 50L60 50Z' fill='%2306363d'/%3E%3Ccircle cx='50' cy='50' r='4.2' fill='%23ffbe2e' stroke='%23fff' stroke-width='1.6'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="artifact-thumbnail" href="thumb.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -332,7 +332,7 @@ input{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line)
 <div class="sheet sh2" id="ready" hidden><div class="shb" data-close></div><div class="shp" role="dialog" aria-modal="true" aria-labelledby="rdh"><span class="grab" aria-hidden="true"></span>
   <h2 id="rdh">جاهز؟</h2>
   <ul class="rlist">
-    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M12 8v5M12 16.5v.5"/></svg><span><b>لا تخرج من الصفحة</b> حتى ينتهي الاختبار.</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M12 8v5M12 16.5v.5"/></svg><span><b>يمكنك الخروج والعودة</b>، فالإجابات تُحفظ على هذا الجهاز.</span></li>
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17v.5"/></svg><span>إن لم تعرف الإجابة فاضغط <b>«لا أعرف»</b>.</span></li>
   </ul>
   <div class="lk" id="lk"></div>
@@ -368,6 +368,7 @@ input{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line)
 <style>
 #report{padding-block:24px 48px}
 .card{border:2px solid var(--line);border-radius:24px;overflow:hidden}
+.cmpb{border:2px solid var(--line);border-radius:20px;padding:14px 16px;margin-bottom:14px;background:var(--soft)}.cmpb h3{margin:0 0 4px;font-size:18px}.cmpb p{margin:6px 0 0}.cmpb .cmpd{color:var(--mut);font-size:14px}.cmpb .cmpu b{color:var(--gt)}.cmpb .cmpn b{color:var(--rt)}.cmpb .cmps{color:var(--mut)}
 .card>div{padding-inline:clamp(16px,4vw,24px)}
 .chead{background:var(--blue);color:#fff;padding-block:20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .chead h2{font-size:clamp(24px,5vw,32px)}
@@ -528,7 +529,7 @@ details.integ.warn summary small{color:var(--rt)}
 </div>
 
 <section id="report" class="wrap" hidden>
-  <div class="card" id="card"></div>
+  <div class="cmpb" id="prevcmp" hidden></div><div class="card" id="card"></div>
   <div class="more"><a class="ghost" id="wa" href="#" target="_blank" rel="noopener">إرسال الملخّص نصًّا على واتساب</a><button class="ghost" id="copy">نسخ الملخّص</button></div>
   <p id="msg" role="status"></p>
   <div class="acts rbar">
@@ -1060,7 +1061,12 @@ function closePad(){$('pad').hidden=true;cur=null;document.body.style.overflow='
   if(st.v==='quiz'){draw();$('padb').focus()}else if(st.v==='practice'){const y=scrollY;practice(st.pr.k,true);scrollTo(0,y);$('pcard').querySelector('[data-pad="'+padFrom+'"]')?.focus()}}
 const PADI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-3.9 1 1-3.9z"/></svg>';
 const padBtn=(key,id,extra)=>{const h=!!pads[key]?.length,l=h?'افتح مسودتك لهذا السؤال':'مسودة لحل المسألة';return '<button class="ib'+(h?' has':'')+'" '+extra+' aria-haspopup="dialog" aria-label="'+l+'" title="'+l+'">'+PADI+'</button>'};
-const save=()=>{window.claude?.hot?.snapshot?.(()=>st)};
+// Progress is kept on this device: an unfinished test resumes after the page is closed or reloaded.
+const LRUN=LS.replace('practice','run'),LHIS=LS.replace('practice','hist');
+const save=()=>{window.claude?.hot?.snapshot?.(()=>st);try{if(st.v==='start')localStorage.removeItem(LRUN);else localStorage.setItem(LRUN,JSON.stringify({t:Date.now(),st}))}catch(e){}};
+const saved=()=>{try{const d=JSON.parse(localStorage.getItem(LRUN));if(!d||!d.st)return {};const age=Date.now()-d.t;
+  // An unfinished test is kept for 3 days, a report for 30 days.
+  if(age>(d.st.v==='quiz'||d.st.v==='lock'?3:30)*864e5){localStorage.removeItem(LRUN);return {}}d.st.warn=false;return d.st}catch(e){return {}}};
 
 let kick=()=>{};
 function show(v){document.documentElement.dataset.v=v;if(!$('pad').hidden||!$('shot').hidden){$('pad').hidden=$('shot').hidden=true;document.body.style.overflow=''}st.v=v;['start','quiz','lock','report','practice'].forEach(x=>$(x).hidden=x!==v);scrollTo(0,0);kick()}
@@ -1133,14 +1139,8 @@ function begin(){
   const A=att();A.n=(A.n||0)+1;A.a.push({t:st.t0,nm:st.name,d:0});A.a=A.a.slice(-50);attSave(A);st.att=A.n;
   show('quiz');draw();save();
 }
-// Each exit from the page during the test: exits 1 and 2 give a warning, exit 3 restarts the test.
-// The allowance (2 warnings) starts again after a restart.
-const MAXW=2;
-function leave(){
-  st.out=(st.out||0)+1;st.ex=(st.ex||0)+1;
-  if(st.ex>MAXW){restart();return}
-  st.warn='w'+st.ex;draw();save();
-}
+// Leaving the page during the test is only counted for the report; progress is saved and the test resumes.
+function leave(){st.out=(st.out||0)+1;st.warn=false;save()}
 function restart(){
   st.rs=(st.rs||0)+1;st.ex=0;st.warn='r';deal();
   if(!$('pad').hidden){$('pad').hidden=true;document.body.style.overflow='';cur=null}
@@ -1402,7 +1402,7 @@ function report(){
   const A=att(),me=A.a.find(x=>x.t===st.t0),prev=A.a.filter(x=>x.t<st.t0);if(me&&!me.d){me.d=1;attSave(A)}
   const pund=prev.filter(x=>!x.d).length,lastPrev=prev.length?prev[prev.length-1].t:0,rsT=(A.r||[]).filter(t=>t>lastPrev).pop();
   const tries=k=>k===1?'محاولة واحدة':k===2?'محاولتان':pl(k,'محاولات','محاولة');
-  const IL=[['مدة الاختبار',dur],['الخروج من الصفحة',ex+(rs?'، وأُعيد الاختبار '+cnt(rs):'')],
+  const IL=[['مدة الاختبار',dur],['مرات الخروج من الصفحة ثم العودة',ex+(rs?'، وأُعيد الاختبار '+cnt(rs):'')],
     bl?['النقر خارج صفحة الاختبار',cnt(bl)+' (على الكمبيوتر قد يكون النقر بريئًا)']:null,
     ['إجابات في أقل من ٤ ثوانٍ',num(fast)],
     ['ثقة الطالب','صحيحة مع تخمين: '+num(gsT)+' · خاطئة مع ثقة: '+num(cwT)],
@@ -1410,7 +1410,7 @@ function report(){
     ['المحاولة','رقم '+num(st.att||1)+' على هذا الجهاز'+(prev.length?' (قبلها '+tries(prev.length)+(pund?'، منها '+num(pund)+' لم تكتمل':'')+')':'')],
     rsT?['رمز ولي الأمر','أُزيل عبر «نسيت الرمز» في '+dstr(rsT)]:null].filter(Boolean);
   const NT=[fast>st.qi.length/4?'كثرة الإجابات السريعة قد تعني التخمين.':'',bad.length?'اختلاف الإجابة بين سؤالين متشابهين قد يعني تخمينًا أو مساعدة من أحد.':'',cwT?'الخطأ مع الثقة يعني فهمًا خاطئًا ثابتًا، وهو أولى بالتصحيح.':''].filter(Boolean);
-  const iw=out||bl||fast>st.qi.length/4||bad.length||rsT;
+  const iw=bl||fast>st.qi.length/4||bad.length||rsT;
   const PD=st.qi.map((n,i)=>({n,i})).filter(o=>(pads['q'+o.n]||[]).some(s=>!s.e));
   const d=new Date(),date=num(d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear());
   const nm=esc(st.name),all=st.sel.length===U.length;
@@ -1518,6 +1518,21 @@ $('pcard').addEventListener('click',e=>{
   const b=e.target.closest('[data-k]');if(b){practice(b.dataset.k);return}
   if(e.target.closest('#back')){report()}
 });
+{const r0=report;report=function(){r0();cmpBlock()}}
+function cmpBlock(){const box=$('prevcmp');box.hidden=true;try{
+  const R=result(),lv={},nmK=st.name.replace(/\s+/g,' ').trim();R.forEach(x=>lv[x.id]=x.lv);
+  let H=[];try{H=JSON.parse(localStorage.getItem(LHIS))||[]}catch(e){}
+  if(!H.some(h=>h.t===st.t0)){H.push({t:st.t0,nm:nmK,lv});H=H.slice(-30);try{localStorage.setItem(LHIS,JSON.stringify(H))}catch(e){}}
+  const prev=H.filter(h=>h.t<st.t0&&h.nm===nmK&&Object.keys(lv).some(k=>h.lv[k])).pop();if(!prev)return;
+  const rk={r:0,y:1,g:2},up=[],dn=[];let same=0;
+  Object.keys(lv).forEach(k=>{if(!prev.lv[k])return;const d=rk[lv[k]]-rk[prev.lv[k]];if(d>0)up.push(S[SI[k]].n);else if(d<0)dn.push(S[SI[k]].n);else same++});
+  const ms=k=>k===1?'مهارة واحدة':k===2?'مهارتين':pl(k,'مهارات','مهارة');
+  const head=up.length&&!dn.length?'تقدّم واضح منذ المحاولة السابقة':up.length>dn.length?'تقدّم منذ المحاولة السابقة':dn.length>up.length?'تراجع في بعض المهارات منذ المحاولة السابقة':'المستوى قريب من المحاولة السابقة';
+  box.innerHTML='<h3>'+head+'</h3><p class="cmpd">مقارنة بمحاولة '+esc(nmK)+' يوم '+dstr(prev.t)+' على هذا الجهاز، في المهارات المشتركة بين المحاولتين.</p>'+
+    (up.length?'<p class="cmpu"><b>تحسّن في '+ms(up.length)+':</b> '+up.join('، ')+'</p>':'')+
+    (dn.length?'<p class="cmpn"><b>تراجع في '+ms(dn.length)+':</b> '+dn.join('، ')+'</p>':'')+
+    (same?'<p class="cmps">بقي المستوى كما هو في '+ms(same)+'.</p>':'');
+  box.hidden=false}catch(e){}}
 $('again').addEventListener('click',()=>{$('nm').value='';lockUI();show('start');save()});
 $('img').addEventListener('click',openShot);
 $('shs').addEventListener('click',async()=>{if(!shFile)return;try{await navigator.share({files:[shFile],title:'تقرير بوصلة'})}catch(e){if(e.name!=='AbortError'){$('shs').hidden=$('shn1').hidden=true;const m=$('shm');m.style.color='var(--rt)';m.textContent='المشاركة غير متاحة هنا. استخدم «نسخ الصورة».'}}});
@@ -1584,7 +1599,7 @@ function hintShow(){
 $('begin').addEventListener('click',()=>{hintDone=false},true);
 document.addEventListener('click',e=>{if(e.target.closest('#padb')){hintDone=true;hintHide()}else if(e.target.closest('#opts,#conf,#next,#prev,#idk')&&!document.querySelector('.phint'))clearTimeout(hintT)},true);
 addEventListener('scroll',hintHide,{passive:true});
-window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??saved());
 }
 </script>
 </body>
