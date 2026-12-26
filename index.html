@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بوصلة: تشخيص الرياضيات</title>
-<meta name="claude:search" content="صفحة بداية لموقع بوصلة لتشخيص الرياضيات. يختار ولي الأمر صف ابنه (الخامس أو السادس) فتتجه إبرة البوصلة نحوه، ثم يبدأ الاختبار التشخيصي. تصميم فيروزي هادئ بخط عربي.">
+<meta name="claude:search" content="صفحة بداية لموقع بوصلة لتشخيص الرياضيات. يختار ولي الأمر صف ابنه (الثاني أو الرابع أو الخامس أو السادس) فتتجه إبرة البوصلة نحوه، ثم يبدأ الاختبار التشخيصي. تصميم فيروزي هادئ بخط عربي.">
 <meta name="description" content="اختبار تشخيصي في الرياضيات يبيّن لولي الأمر ما أتقنه ابنه وما يحتاج تدريبًا، مع تقرير وتدريبات.">
 <meta name="theme-color" content="#0b7a88">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M85.74 40.42A37 37 0 0 1 40.42 85.74' fill='none' stroke='%2306363d' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M14.26 59.58A37 37 0 0 1 59.58 14.26' fill='none' stroke='%2306363d' stroke-width='11' stroke-linecap='round'/%3E%3Cg transform='rotate(45 50 50)'%3E%3Cpath d='M50 4L50 50L40 50Z' fill='%23096d7a'/%3E%3Cpath d='M50 4L60 50L50 50Z' fill='%230e8a9a'/%3E%3Cpath d='M50 96L40 50L50 50Z' fill='%237ccbd5'/%3E%3Cpath d='M50 96L50 50L60 50Z' fill='%2306363d'/%3E%3Ccircle cx='50' cy='50' r='4.2' fill='%23ffbe2e' stroke='%23fff' stroke-width='1.6'/%3E%3C/g%3E%3C/svg%3E">
@@ -31,7 +31,8 @@ h1,h2,b.h{font-family:"Readex Pro",Tajawal,sans-serif}
 #ndl{transform-box:view-box;transform-origin:50px 50px;transition:transform 1.1s var(--spring)}
 .dial.idle #ndl{animation:sway 3.4s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
-.pin{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font:700 26px "Readex Pro";background:#fff;color:#7d8d92;border:3px solid #cfe5e9;flex:none;transition:all .35s var(--eo);cursor:pointer;margin-top:66px}
+.pcol{display:flex;flex-direction:column;gap:12px;margin-top:66px}
+.pin{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font:700 26px "Readex Pro";background:#fff;color:#7d8d92;border:3px solid #cfe5e9;flex:none;transition:all .35s var(--eo);cursor:pointer}
 .pin.on{background:linear-gradient(180deg,#14848f,#0b6670);color:#fff;border-color:#fff;box-shadow:0 8px 16px -6px #0b6670;transform:scale(1.08)}
 /* grade cards */
 .ask{text-align:center;font:700 20px "Readex Pro";margin:22px 0 12px}
@@ -64,12 +65,14 @@ footer b{color:var(--h2);font-family:"Readex Pro"}
 </header>
 <main class="wrap">
   <div class="dialw" aria-hidden="true">
-    <span class="pin" data-g="5">٥</span>
+    <div class="pcol"><span class="pin" data-g="2">٢</span><span class="pin" data-g="4">٤</span></div>
     <div class="dial idle" id="dial"><svg viewBox="0 0 100 100"><path d="M85.74 40.42A37 37 0 0 1 40.42 85.74" fill="none" stroke="#0b7a88" stroke-width="9" stroke-linecap="round"/><path d="M14.26 59.58A37 37 0 0 1 59.58 14.26" fill="none" stroke="#0b7a88" stroke-width="9" stroke-linecap="round"/><g id="ndl"><g transform="rotate(0 50 50)"><path d="M50 4L50 50L40 50Z" fill="#e9a20f"/><path d="M50 4L60 50L50 50Z" fill="#ffbe2e"/><path d="M50 96L40 50L50 50Z" fill="#7cb9c1"/><path d="M50 96L50 50L60 50Z" fill="#0b7a88"/><circle cx="50" cy="50" r="4.2" fill="#fff" stroke="#065560" stroke-width="1.6"/></g></g></svg></div>
-    <span class="pin" data-g="6">٦</span>
+    <div class="pcol"><span class="pin" data-g="5">٥</span><span class="pin" data-g="6">٦</span></div>
   </div>
   <p class="ask" id="ask">في أي صف ابنك؟</p>
   <div class="seg" role="radiogroup" aria-labelledby="ask">
+    <label class="opt"><input type="radio" name="g" value="2"><span><b>الصف الثاني</b><small>٦ فصول · ٢٢ مهارة</small></span></label>
+    <label class="opt"><input type="radio" name="g" value="4"><span><b>الصف الرابع</b><small>٦ فصول · ٢٤ مهارة</small></span></label>
     <label class="opt"><input type="radio" name="g" value="5"><span><b>الصف الخامس</b><small>٦ فصول · ٢٤ مهارة</small></span></label>
     <label class="opt"><input type="radio" name="g" value="6"><span><b>الصف السادس</b><small>٥ فصول · ٢٠ مهارة</small></span></label>
   </div>
@@ -85,7 +88,7 @@ footer b{color:var(--h2);font-family:"Readex Pro"}
 </main>
 <script>
 {
-  const G={5:{w:'الخامس',href:'grade5/index.html',deg:90},6:{w:'السادس',href:'grade6/index.html',deg:-90}};
+  const G={2:{w:'الثاني',href:'grade2/index.html',deg:45},4:{w:'الرابع',href:'grade4/index.html',deg:135},5:{w:'الخامس',href:'grade5/index.html',deg:-45},6:{w:'السادس',href:'grade6/index.html',deg:-135}};
   const dial=document.getElementById('dial'),ndl=document.getElementById('ndl'),go=document.getElementById('go'),pins=document.querySelectorAll('.pin'),radios=document.querySelectorAll('input[name=g]');
   function pick(g){
     const c=G[g];if(!c)return;
